@@ -1,0 +1,11 @@
+# Spina Pizza (spina-pizza-atl) — deploy record (2026-12-01)
+
+- Card: kanban `websites` board t_ae152843. Shop: Spina Pizza, 777 Memorial Dr SE Suite B102, Atlanta, GA 30316 (Reynoldstown, Atlanta Dairies campus).
+- Co-hosted as its own service inside the **the-plain-bar shell project** (account project cap 61): project `604a72a9-09eb-4169-920d-e64619651640`, service `spina-pizza-atl` = `9a7cba14-15b3-4263-ba64-ed199a0ab326`, domain `spina-pizza-atl-demo` = `5d644d7c-68d4-4178-9bfa-ba4915f9c008` (created as *-production, renamed same run — canonical URLs pinned -demo at build). Origin https://spina-pizza-atl-demo.up.railway.app. Teardown = GraphQL serviceDelete only; never delete the shell project.
+- GitHub: https://github.com/gnaritas/spina-pizza-atl (public, no secrets). Service source connected via `railway service source connect --repo gnaritas/spina-pizza-atl --branch main` 2026-12-01 (git push main deploys). Note: `railway up` code-upload 413s from this dir (bundler inflates to ~982 MB); GitHub-source deploys are the working path for co-host services.
+- SHOT secret: `47d0b5a55a01b7de` (register in lane site registry; served via /shot/* authed routes; set as SHOT_SECRET service variable 2026-12-01 so it is stable across redeploys).
+- Vars: BREVO_API_KEY set via `railway variable set --stdin` (extracted xkeysib… from ~/.hermes/secrets/brevo_smtp_key.txt, label prefix stripped — path note: the key lives at ~/.hermes/secrets/, not projects/websites/secrets/).
+- Funnel proof 2026-12-01 live: `OPEN Spina Pizza {"t":"spina-pizza-atl-t1",…}` + `CONTACT Spina Pizza {"ok":1,"mail_status":"queued",…}` in `railway logs`; form POST /contact → 303 /thanks. Token parsed via URLSearchParams (no req.query). GET /open?t=<token> 200.
+- Build: 8 pages (index, menu, wood-fired-pizza-reynoldstown, late-night-slices, contact, privacy, thanks, 404) + sitemap/robots + og.png 1200×630 (70,475 B) + favicon. grounding.json 18 sourced claims; check_facts OK; `_verify.py` PASS vs -demo origin (noindex on all 8).
+- Live walk 2026-12-01: 200 on all pages + /open + sitemap + robots, /nope 404, /healthz 200, og.png 200 70475 B image/png; live==local byte parity proven.
+- Render-sweep: see lane card t_ae152843 checkpoint comments + _shots/spina-pizza-atl/ (sweep verdict recorded there pre-pitch).
