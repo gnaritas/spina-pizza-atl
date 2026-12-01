@@ -5,7 +5,7 @@
 # arm proof: sha256('spina-pizza-atl')%2=1 -> v7 'Website demo for Spina Pizza' (subject swap pilot cohort >=2026-11-24)
 # pilot facts: opening 2026-08-27 Thu per DiningOut 'Atlanta's Plate Is Full of News' (2026-08-31, quick-bites item); reg proxy, domain registered 2023-08-13 (Verisign RDAP) pre-concept -> age 96d 'older'
 # price: T1 founder bundle $249 + $39/mo care optional (PAYMENT.md; live link buy.stripe.com/14A14ockBahRdfIcb93ks09)
-# core-word count at draft: 97 (<=110); links exactly 2
+# canonical SEND file = pitch-draft.md (2-link v7 form, 76 core words); this file is the annotated source
 # tz: America/New_York (verified address Atlanta GA); t1 token spina-pizza-atl-t1
 
 Website demo for Spina Pizza
